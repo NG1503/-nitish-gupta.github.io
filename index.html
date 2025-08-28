@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nitish Gupta | Data Engineer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Fira+Code:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+</head>
+<body>
+
+    <header>
+        <nav class="container">
+            <div class="logo">Nitish Gupta</div>
+            <ul>
+                <li><a href="#summary">Summary</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li>
+                    <button id="theme-toggle" title="Toggle theme">
+                        <span class="toggle-track">
+                            <span class="toggle-knob">
+                                <i class="fas fa-moon"></i>
+                            </span>
+                        </span>
+                    </button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <canvas id="hero-canvas"></canvas>
+            <div class="container hero-layout">
+                <img src="profile.jpg" alt="Profile photo of Nitish Gupta" class="profile-photo hidden slide-from-bottom">
+                <div class="hero-text hidden slide-from-bottom">
+                    <h1>Nitish Gupta</h1>
+                    <h2>Python Data Engineer | Backup & Infra Specialist</h2>
+                    <div class="contact-info">
+                        <span><i class="fas fa-map-marker-alt"></i> Bengaluru, India</span>
+                        <span><a href="mailto:nitish.gupta1503@gmail.com"><i class="fas fa-envelope"></i> nitish.gupta1503@gmail.com</a></span>
+                        <span><a href="tel:+918962763022"><i class="fas fa-phone"></i> +91 8962763022</a></span>
+                        <span><a href="https://www.linkedin.com/in/your-linkedin-profile" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container page-content">
+            <section id="summary">
+                <h3 class="hidden slide-from-left"><i class="fas fa-user-tie"></i> Professional Summary</h3>
+                <p>
+                    Python Data Engineer with 3 years of experience in building and optimizing ETL pipelines, SQL query performance tuning, and enterprise backup administration. Skilled in Python (pandas, NumPy, SQLAlchemy, PySpark), SQL, and automation frameworks. Hands-on expertise in Veritas NetBackup, Rubrik, and SCOM for enterprise data protection and recovery. Experienced in CI/CD tools (Jenkins, GitLab, Azure DevOps) and cloud platforms (AWS, Azure). Proven track record in automating workflows, ensuring data quality, and achieving 99.9% backup success for mission-critical workloads.
+                </p>
+            </section>
+
+            <section id="experience-wrapper">
+                <div class="sticky-container">
+                    <div class="experience-heading hidden slide-from-left">
+                        <h3><i class="fas fa-briefcase"></i> Experience</h3>
+                    </div>
+                    <div id="experience" class="scrollable-content">
+                        <article class="timeline-item">
+                            <h4>Project Engineer / Data Engineer</h4>
+                            <h5>Wipro Limited, Bengaluru</h5>
+                            <p class="date">May 2022 - Present</p>
+                            
+                            <div class="client-project">
+                                <h6>Client: On-Prem BITS | NetBackup Administrator L2 (Jan 2024 – Present)</h6>
+                                <ul>
+                                    <li>Administered Veritas NetBackup, Rubrik, and SCOM across Windows/Linux/VMware environments, achieving 99.9% backup success rate.</li>
+                                    <li>Resolved 100+ recurring backup failures per month, cutting recovery time by 30%.</li>
+                                    <li>Configured backup policies for Oracle, SQL Server, and VMware, reducing storage costs by 15%.</li>
+                                </ul>
+                                <p class="tech-stack"><strong>Tech:</strong> <i class="devicon-oracle-original tech-icon" title="Oracle"></i> <i class="devicon-microsoftsqlserver-plain tech-icon" title="SQL Server"></i> <i class="devicon-vmware-plain tech-icon" title="VMware"></i> Veritas NetBackup, ITIL, ServiceNow</p>
+                            </div>
+    
+                            <div class="client-project">
+                                <h6>Client: ANZ Bank Ltd. | Python Data Engineer (June 2022 – Jan 2024)</h6>
+                                <ul>
+                                    <li>Engineered and optimized Python-based ETL pipelines handling 10M+ records daily.</li>
+                                    <li>Designed and tuned complex SQL queries, reducing execution time by 35%.</li>
+                                    <li>Automated pipeline validation using Python (pandas, pytest), accelerating release cycles by 40%.</li>
+                                </ul>
+                                <p class="tech-stack"><strong>Tech:</strong> <i class="devicon-python-plain tech-icon" title="Python"></i> <i class="devicon-pandas-original tech-icon" title="Pandas"></i> <i class="devicon-git-plain tech-icon" title="Git"></i> <i class="devicon-jenkins-line tech-icon" title="Jenkins"></i> <i class="devicon-gitlab-plain tech-icon" title="GitLab"></i> SQL, ETL</p>
+                            </div>
+                        </div>
+                        <article class="timeline-item">
+                            <h4>IT Intern</h4>
+                            <h5>ACC Ltd.</h5>
+                            <p class="date">Jun 2021 – Jul 2021</p>
+                            <ul>
+                                <li>Supported system upgrades, troubleshooting, and network maintenance.</li>
+                                <li>Assisted in software testing and resolved 20+ technical issues per week.</li>
+                            </ul>
+                            <p class="tech-stack"><strong>Tech:</strong> IT Support, Networking, System Administration</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section id="skills">
+                <h3 class="hidden slide-from-left"><i class="fas fa-cogs"></i> Technical Skills</h3>
+                <div class="skills-grid">
+                    <div class="skill-category hidden slide-from-bottom"><h4>Languages</h4><p><i class="devicon-python-plain tech-icon"></i> Python <i class="devicon-sqldeveloper-plain tech-icon"></i> SQL <i class="devicon-bash-plain tech-icon"></i> Shell</p></div>
+                    <div class="skill-category hidden slide-from-bottom"><h4>Databases</h4><p><i class="devicon-oracle-original tech-icon"></i> Oracle <i class="devicon-microsoftsqlserver-plain tech-icon"></i> SQL Server <i class="devicon-mysql-plain tech-icon"></i> MySQL <i class="devicon-postgresql-plain tech-icon"></i> PostgreSQL</p></div>
+                    <div class="skill-category hidden slide-from-bottom"><h4>Cloud & Infra</h4><p><i class="devicon-amazonwebservices-original tech-icon"></i> AWS <i class="devicon-azure-plain tech-icon"></i> Azure <i class="devicon-vmware-plain tech-icon"></i> VMware</p></div>
+                    <div class="skill-category hidden slide-from-bottom"><h4>Data & ETL</h4><p><i class="devicon-pandas-original tech-icon"></i> Pandas <i class="devicon-numpy-original tech-icon"></i> NumPy <i class="devicon-databricks-original tech-icon"></i> Databricks</p></div>
+                    <div class="skill-category hidden slide-from-bottom"><h4>DevOps & Tools</h4><p><i class="devicon-git-plain tech-icon"></i> Git <i class="devicon-jenkins-line tech-icon"></i> Jenkins <i class="devicon-gitlab-plain tech-icon"></i> GitLab</p></div>
+                    <div class="skill-category hidden slide-from-bottom"><h4>BI Tools</h4><p>Power BI, Tableau</p></div>
+                </div>
+            </section>
+
+            <section id="projects">
+                <h3 class="hidden slide-from-left"><i class="fas fa-project-diagram"></i> Projects</h3>
+                <div class="project-card hidden slide-from-bottom">
+                    <h4>SQL Quest</h4>
+                    <p>Developed an interactive SQL learning game with a built-in SQL editor. Features include query execution, schema visualization, real-time feedback, and gamification elements to improve SQL learning engagement.</p>
+                    <p class="tech-stack"><strong>Tech:</strong> <i class="devicon-html5-plain tech-icon"></i> HTML5 <i class="devicon-css3-plain tech-icon"></i> CSS3 <i class="devicon-javascript-plain tech-icon"></i> JavaScript</p>
+                </div>
+            </section>
+
+            <section id="education">
+                <h3 class="hidden slide-from-left"><i class="fas fa-graduation-cap"></i> Education</h3>
+                <div class="edu-card hidden slide-from-bottom">
+                    <h4>Bachelor of Technology in Computer Science Engineering</h4>
+                    <p>Raipur, Chhattisgarh</p>
+                    <p class="date">July 2018 – Jun 2022</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer id="contact">
+        <div class="container">
+            <h3><i class="fas fa-paper-plane"></i> Contact Me</h3>
+            <p>I'm open to new opportunities and collaborations. Let's connect!</p>
+            <div class="contact-links">
+                <a href="mailto:nitish.gupta1503@gmail.com" class="contact-button"><i class="fas fa-envelope"></i> Email Me</a>
+                <a href="https://www.linkedin.com/in/your-linkedin-profile" target="_blank" class="contact-button"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                <a href="tel:+918962763022" class="contact-button"><i class="fas fa-phone"></i> Call Me</a>
+            </div>
+        </div>
+    </footer>
+
+    <button id="back-to-top" title="Go to top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>
